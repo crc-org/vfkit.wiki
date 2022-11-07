@@ -1,0 +1,19 @@
+For vfkit testing, it's useful to have older/newer macOS versions easily available. I did this using an external hard drive and with the help of [this article](https://www.macworld.com/article/672585/how-to-install-macos-on-an-external-drive.html). If you want to install an older version of macOS than the one on your mac, some form of USB key/SD card/... for the installer is needed.
+
+- Prepare the external hard drive
+  - Plug the external hard drive
+  - Start Disk Utility
+  - Click on View/Show all devices
+  - Erase the whole external hard drive, format it as AFPS and use a GUID partition table
+- Get the installation files
+  - Download the macOS version you want from the Mac App Store. I had to go through a search engine to find the correct links, for example, [macOS 12 (Monterey)](https://apps.apple.com/us/app/macos-monterey/id1576738294?mt=12).
+  - Once it's downloaded, run `sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/macOS\ Installer` (I created reformatted the SD card I used in Disk Utility and named it `macOS Installer`)
+- Install macOS
+  - Shutdown the mac
+  - Turn it on and hold the power button until it tells you it is opening the startup menu
+  - Pick the device where you put the installation files
+  - This will start the installation process, tell it to install to the external hard drive
+  - The process will take some time and reboot the mac a few times
+- Et voilà! Once this completes, it will reboot into the macOS you just installed
+
+I haven't tried it yet, but it should be possible to install multiple macOS versions on the same drive by creating more APFS volumes, and telling macOS to install there.
