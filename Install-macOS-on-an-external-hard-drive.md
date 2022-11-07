@@ -7,7 +7,7 @@ For vfkit testing, it's useful to have older/newer macOS versions easily availab
   - Erase the whole external hard drive, format it as AFPS and use a GUID partition table
 - Get the installation files
   - Download the macOS version you want from the Mac App Store. I had to go through a search engine to find the correct links, for example, [macOS 12 (Monterey)](https://apps.apple.com/us/app/macos-monterey/id1576738294?mt=12).
-  - Once it's downloaded, run `sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/macOS\ Installer` (I created reformatted the SD card I used in Disk Utility and named it `macOS Installer`)
+  - Once it's downloaded, run `sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/macOS\ Installer` (I created reformatted the SD card I used in Disk Utility and named it `macOS Installer`). Apple documents this [here](https://support.apple.com/en-us/HT201372).
 - Install macOS
   - Shutdown the mac
   - Turn it on and hold the power button until it tells you it is opening the startup menu
