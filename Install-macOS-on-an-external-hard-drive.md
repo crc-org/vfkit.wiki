@@ -17,3 +17,8 @@ For vfkit testing, it's useful to have older/newer macOS versions easily availab
 - Et voilà! Once this completes, it will reboot into the macOS you just installed
 
 I haven't tried it yet, but it should be possible to install multiple macOS versions on the same drive by creating more APFS volumes, and telling macOS to install there.
+
+Some post-install steps:
+- Install [brew](https://brew.sh), this will install the xcode command line tools which include git
+- Install [go](https://go.dev/dl/). This can be done from the command line with `sudo installer -pkg $(GOPKG) -target /`
+- Enable ssh from macOS sharing options (remote session)
