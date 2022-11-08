@@ -16,7 +16,7 @@ For vfkit testing, it's useful to have older/newer macOS versions easily availab
   - The process will take some time and reboot the mac a few times
 - Et voilà! Once this completes, it will reboot into the macOS you just installed
 
-I haven't tried it yet, but it should be possible to install multiple macOS versions on the same drive by creating more APFS volumes, and telling macOS to install there.
+It's possible to install multiple macOS versions on the same drive by creating more APFS volumes, and telling macOS to install on a different volume each time. It's not possible to rename a volume after macOS has been installed to it, so make sure to use descriptive volume names from the start. macOS shows the volume names in its boot manager.
 
 Some post-install steps:
 - Install [brew](https://brew.sh), this will install the xcode command line tools which include git
