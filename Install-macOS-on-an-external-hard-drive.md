@@ -10,7 +10,8 @@ For vfkit testing, it's useful to have older/newer macOS versions easily availab
   - Once it's downloaded, run `sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/macOS\ Installer` (I created reformatted the SD card I used in Disk Utility and named it `macOS Installer`). Apple documents this [here](https://support.apple.com/en-us/HT201372).
 - Install macOS
   - Shutdown the mac
-  - Turn it on and hold the power button until it tells you it is opening the startup menu
+  - M1: Turn it on and hold the power button until it tells you it is opening the startup menu
+  - Intel: Turn it on and hold the option key until it opens the startup menu
   - Pick the device where you put the installation files
   - This will start the installation process, tell it to install to the external hard drive
   - The process will take some time and reboot the mac a few times
