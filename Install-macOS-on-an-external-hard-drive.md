@@ -1,4 +1,5 @@
 For vfkit testing, it's useful to have older/newer macOS versions easily available. I did this using an external hard drive and with the help of [this article](https://www.macworld.com/article/672585/how-to-install-macos-on-an-external-drive.html). If you want to install an older version of macOS than the one on your mac, some form of USB key/SD card/... for the installer is needed.
+You can install a newer macOS version from your current macOS instance, just run the installer once it's downloaded, and point it at the external hard drive instead of your local disk.
 
 - Prepare the external hard drive
   - Plug the external hard drive
